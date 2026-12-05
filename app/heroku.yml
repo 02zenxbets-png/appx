@@ -1,0 +1,6 @@
+build:
+  languages:
+    - python
+
+run:
+  worker: python -m Extractor

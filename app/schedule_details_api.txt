@@ -1,0 +1,247 @@
+PW Pro schedule-details API
+==========================
+
+Request
+-------
+GET {base_api}/v1/batches/{batch_id}/subject/{sub_id}/schedule/{schedule_id}/schedule-details
+
+Parameters:
+- batch_id: the batch ID.
+- sub_id: the subject entry ID returned by /v1/batches/{batch_id}/subjects.
+- schedule_id: a schedule ID discovered from a chapter content list. This is
+  not the chapter ID.
+
+Authorization header:
+Authorization: Bearer <PW_ACCESS_TOKEN>
+
+Python example
+--------------
+import aiohttp
+
+
+async def fetch_schedule_details(
+    session: aiohttp.ClientSession,
+    base_api: str,
+    batch_id: str,
+    sub_id: str,
+    schedule_id: str,
+    access_token: str,
+) -> dict:
+    url = (
+        f"{base_api}/v1/batches/{batch_id}/subject/{sub_id}"
+        f"/schedule/{schedule_id}/schedule-details"
+    )
+    headers = {
+        "Authorization": f"Bearer {access_token}",
+        "Accept": "application/json",
+        "client-id": "system-admin",
+        "client-version": "100",
+        "client-type": "WEB",
+    }
+
+    async with session.get(url, headers=headers, ssl=False) as response:
+        response.raise_for_status()
+        payload = await response.json(content_type=None)
+
+    if not isinstance(payload, dict) or not isinstance(payload.get("data"), dict):
+        raise ValueError("Unexpected schedule-details response")
+    return payload
+
+
+Response fields seen in live responses
+--------------------------------------
+{
+  "success": true,
+  "data": {
+    "_id": "<schedule_id>",
+    "topic": "<schedule title>",
+    "isDPPNotes": false,
+    "isDPPVideos": false,
+    "videoDetails": {
+      "id": "<video id>",
+      "videoUrl": "<may be empty>",
+      "hls_url": "<may be empty>"
+    },
+    "homeworkIds": [
+      {
+        "topic": "<attachment title>",
+        "attachmentIds": [
+          {
+            "baseUrl": "<storage base URL>",
+            "key": "<storage key; may be empty>",
+            "name": "<file name>"
+          }
+        ]
+      }
+    ],
+    "dpp": {
+      "homeworkIds": []
+    }
+  }
+}
+
+Notes
+-----
+- schedule-details returns data for one schedule, not a whole chapter or batch.
+- A chapter can have multiple schedules, so each schedule ID needs its own
+  request. The response may include video metadata, class-note attachments,
+  DPP attachments, and DPP flags.
+- Check nested dpp.homeworkIds as well as isDPPNotes: live data has contained
+  DPP attachments even when isDPPNotes was false.
+- Only construct a file URL when both baseUrl and key are non-empty.
+- Keep access tokens and signed/storage URLs private.
+
+Sanitized live schedule-details response
+---------------------------------------
+Fetched from one PSIR notes schedule in the supplied batch. Every non-empty
+value is replaced with "<hidden>"; empty strings and empty arrays remain empty.
+Null values remain null. Object keys and response shape are preserved.
+
+{
+  "success": "<hidden>",
+  "data": {
+    "_id": "<hidden>",
+    "availableFor": [],
+    "platformRestricted": "<hidden>",
+    "restrictedSchedule": "<hidden>",
+    "restrictedTime": "<hidden>",
+    "teachers": [
+      "<hidden>"
+    ],
+    "urlType": "<hidden>",
+    "exerciseIds": [],
+    "chessAssignmentIds": [],
+    "chessAssignments": [],
+    "homeworkIds": [
+      {
+        "_id": "<hidden>",
+        "actions": [
+          "<hidden>",
+          "<hidden>",
+          "<hidden>"
+        ],
+        "topic": "<hidden>",
+        "note": "<hidden>",
+        "attachmentIds": [
+          {
+            "_id": "<hidden>",
+            "baseUrl": "<hidden>",
+            "createdAt": "<hidden>",
+            "key": "<hidden>",
+            "name": "<hidden>"
+          }
+        ],
+        "batchSubjectId": "<hidden>",
+        "solutionVideoType": "<hidden>",
+        "solutionVideoUrl": null,
+        "slug": "<hidden>",
+        "status": "<hidden>"
+      }
+    ],
+    "tags": [
+      "<hidden>"
+    ],
+    "isFree": "<hidden>",
+    "isChatEnabled": "<hidden>",
+    "isTCTDisabled": "<hidden>",
+    "isDoubtEnabled": "<hidden>",
+    "isCopilotEnabled": "<hidden>",
+    "isCopilotDoubtAllocationEnabled": "<hidden>",
+    "isAskSaarthiEnabled": "<hidden>",
+    "isBatchAskSaarthiEnabled": "<hidden>",
+    "isCommentDisabled": "<hidden>",
+    "isPathshala": "<hidden>",
+    "isDPPVideos": "<hidden>",
+    "isDPPNotes": "<hidden>",
+    "batchId": "<hidden>",
+    "status": "<hidden>",
+    "batchSubjectId": "<hidden>",
+    "topic": "<hidden>",
+    "date": "<hidden>",
+    "startTime": "<hidden>",
+    "endTime": "<hidden>",
+    "url": "",
+    "day": "<hidden>",
+    "slug": "<hidden>",
+    "timeline": [],
+    "__v": "<hidden>",
+    "conversationId": "<hidden>",
+    "meetingId": null,
+    "meetingPassword": null,
+    "ratingCount": "<hidden>",
+    "isBatchDoubtEnabled": "<hidden>",
+    "chapterId": "<hidden>",
+    "currentlyActive": null,
+    "test": null,
+    "videoDetails": {
+      "_id": "<hidden>",
+      "id": "<hidden>",
+      "name": "<hidden>",
+      "image": "<hidden>",
+      "videoUrl": "",
+      "description": "<hidden>",
+      "duration": "<hidden>",
+      "status": "<hidden>",
+      "types": [
+        "<hidden>",
+        "<hidden>"
+      ],
+      "createdAt": "<hidden>",
+      "drmProtected": "<hidden>",
+      "isZipDownloadEnabled": "<hidden>",
+      "isOTTVideo": "<hidden>",
+      "isCmafEnabled": "<hidden>",
+      "embedCode": "",
+      "video_id": "",
+      "vimeoId": "",
+      "hls_url": ""
+    },
+    "tagIds": [
+      "<hidden>"
+    ],
+    "subject": {
+      "_id": "<hidden>",
+      "name": "<hidden>",
+      "slug": "<hidden>"
+    },
+    "isEmojiEnabled": "<hidden>",
+    "emojiRefreshInterval": "<hidden>",
+    "uWebSocketEnabled": "<hidden>",
+    "lowDataMode": "<hidden>",
+    "isNoteDisabled": "<hidden>",
+    "isContentSecurityEnabled": "<hidden>",
+    "isBatchChatBlocked": "<hidden>",
+    "isShareable": "<hidden>",
+    "mediaChannelId": "<hidden>",
+    "id3Enabled": "<hidden>",
+    "classActiveTime": null,
+    "classEndTime": null,
+    "scheduleType": "<hidden>",
+    "isPollsMigrated": "<hidden>",
+    "videoAnalytics": {
+      "isConvivaEnabled": "<hidden>"
+    },
+    "ldmDelay": "<hidden>",
+    "roomId": null,
+    "newCdnLink": "",
+    "isNonLivePoll": "<hidden>",
+    "isDrmEnabled": "<hidden>",
+    "isSubtopicTimestampEnabled": "<hidden>",
+    "subtopicTimestampStatus": "<hidden>",
+    "timelineType": "<hidden>",
+    "whiteboardType": "<hidden>",
+    "dpp": {},
+    "isParentOrChildDppSchedule": "<hidden>",
+    "isVideoLecture": "<hidden>",
+    "hasAttachment": "<hidden>",
+    "hinglishScheduleId": null,
+    "isSimulatedLecture": "<hidden>",
+    "isImageChatEnabled": "<hidden>",
+    "isRecordedPollEnabled": "<hidden>",
+    "isFomoEnabled": "<hidden>",
+    "topicData": "",
+    "isConnectWithMentorEnabled": "<hidden>",
+    "isPWBooksRedirectionEnabled": "<hidden>",
+    "youTubeRedirect": "<hidden>"
+  }
+}

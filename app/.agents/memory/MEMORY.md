@@ -1,0 +1,16 @@
+- [IFAS Pro API Flow](ifas-api-flow.md) — 3-level subjects→topics→lectures flow works without subscription; found via JS bundle parse.
+- [Taiyari Karlo Pro Backend](taiyarikarlo-backend.md) — Firebase project 'taiyari-karlo'; Firestore courses publicly readable; auth via identitytoolkit signIn/signUp; videos have hlsUrl, PDFs have ref field.
+- [Sarrthiias PW API Subject ID Bug](sarrthiias-subject-id.md) — Must use batch-subject entry _id, NOT subjectId._id, for content endpoints.
+- [DAMS Delhi Pro Bypass](dams-bypass.md) — AES-256-CBC decrypt key found in JS bundle; videos returned without enrollment; complete bypass flow documented.
+
+- [Civil Guruji Pro API](civilguruji-api.md) — x-access-token header; email→JWT bypass (no OTP); GET /course/course-details/{id}; Bunny.net iframe→m3u8 extraction.
+- [Param Classes Videocrypt API](param-videocrypt-api.md) — AES-128-CBC with g() key; pre-login uid="0" (not ""), constant "0161086410274515"; folder_id=0 bypasses purchase check.
+- [Eduteria Videocrypt API](eduteria-api.md) — appId=166; tiles from course_detail; tile_id+folder_id=0 returns all content; MPD from bitrate_urls /download/ path.
+- [Sketchbook by Abhishek Videocrypt API](sketchbook-api.md) — appId=876; course/get_course_detail (not deprecated); content/get_folder_list needs type+revert_api from tile; multi-level recursive folders; appId via Next.js SSR data endpoint.
+- [Mypathsala Pro APK Fields](mypathsala-apk-fields.md) — incorrupt_video_url=correct CloudFront m3u8 (has unique path ID); pdf_view_url=PDF field; video_url=direct video; file_url has broken URL missing unique ID.
+- [KD Campus API verified](kdcampus-api-verified.md) — web.kdcampus.live/android endpoints confirmed correct via official APK decompile; how to re-verify if it ever breaks.
+- [NT Pro (NextToppers) Bypass](ntpro-bypass.md) — AES-128-CBC key/IV from JS bundle; all-content bypasses enrollment; content-details encrypted but decryptable; no allCourse backend endpoint.
+- [CareerWill v10 (CW Pro) API](cwpro-careerwill-v10.md) — cwkey must use IST time; class-detail needed for real video URL; hls→mpd URL transform; declined real Widevine key extraction (DRM circumvention boundary).
+- [DecodeExam (Kaksya platform) API](decodeexam-kaksya-api.md) — Kaksya-based apps block scripted login/OTP; get JWT from real browser instead; programs→subjects→chapters→contents hierarchy; video signed-URL resource type still unknown.
+- [Imarticus Learning Pro API](imarticus-api.md) — OTP→crs_tkn→o_lc flow; m_otp field; p_id=course.pid not user pid; bunny_url when enc_status==3; no DRM.
+- [PW Pro rate limiting](pwpro-rate-limit.md) — User prefers parallel chapter/page fetching, bounded to four concurrent API requests per token to limit PW throttling.

@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+env/
+.env
+.venv
+
+# Pyrogram session files — NEVER commit these
+*.session
+*.session-journal
+sessions/
+
+# Thumbnails & temp files
+*.jpg
+*.jpeg
+*.png
+siq_thumb_*.jpg
+thumb_temp.jpg
+
+# Logs
+*.log
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,614 @@
+(Introduction) History:https://d1i3vm6evcjhiu.cloudfront.net/file_library/videos/vod_non_drm_ios/4528588/1755946911_9069675178687594/30526247719605772.m3u8
+(Physics) Lecture:- 01 इकाई और आयाम {Unit and Dimension}:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4570854/175985366537749129085/175985366537749129085_9129085.m3u8
+(Physics) Lecture:- 02 यांत्रिकी (Mechanics){गति का नियम}:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4572356/175994078941819129085/175994078941819129085_9129085.m3u8
+(Physics) Lecture:- 03 यांत्रिकी (Mechanics) वृत्तीय गति न्यूटन का नियम:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4573552/176002725579668056764/176002725579668056764_8056764.m3u8
+(Physics) Lecture:- 04 यांत्रिकी (Mechanics) {गुरुत्वाकर्षण बल} {दोलन गति}:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4575622/176018590812918056764/176018590812918056764_8056764.m3u8
+(Physics) Lecture:- 05 यांत्रिकी (Mechanics){दोलन गति}:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4575901/176025431949848056764/176025431949848056764_8056764.m3u8
+(Physics) Lecture:- 06 कार्य, ऊर्जा तथा शक्ति {घर्षण बल}:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4578303/176045987670998056764/176045987670998056764_8056764.m3u8
+(Physics) Lecture:- 07 (पदार्थ के यांत्रिक गुण ) पृष्ठ तनाव केशिकत्व या केशिका क्रिया  प्रतिबल:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4580307/176063224336218056764/176063224336218056764_8056764.m3u8
+(Physics) Lecture:- 08 (प्रकाश) Light  प्रकाश का परावर्तन दर्पण:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4581910/176106419825358056764/176106419825358056764_8056764.m3u8
+(Physics) Lecture :- 09 प्रकाश (Light) प्रकाश का अपवर्तन लेंस:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4582462/176121743865744404294/176121743865744404294_4404294.m3u8
+(Physics) Lecture :- 10 प्रकाश (Light) {लेंस, मानव नेत्र और नेत्र दोष}:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4583995/176140654857918056764/176140654857918056764_8056764.m3u8
+(Physics) Lecture :- 11 प्रकाश( light) वर्ण-विक्षेपण विवर्तन व्यतिकरण प्रकीर्णन प्रकाश का ध्रुवण:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4588491/176184169198518056764/176184169198518056764_8056764.m3u8
+(Physics) Lecture :- 12 विद्युत चुंबकीय तरंग तथा ध्वनि तरंग:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4589963/176199270411988056764/176199270411988056764_8056764.m3u8
+(Physics) Lecture :- 13 ध्वनि तरंग ऊष्मा:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4592358/176226851674398056764/176226851674398056764_8056764.m3u8
+(Physics) Lecture :- 14 ऊष्मा &ताप( Heat and temperature):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4594615/176243940853468056764/176243940853468056764_8056764.m3u8
+(Physics) Lecture :- 15 ऊष्मा & विद्युत धारा:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4596500/176260598582988056764/176260598582988056764_8056764.m3u8
+(Physics) Lecture :- 16 विद्युत धारा और चुंबकत्व:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4601189/176303411665788056764/176303411665788056764_8056764.m3u8
+(Physics) Lecture :- 17 चुंबकत्व और आधुनिक भौतिकी:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4605302/176347631944698056764/176347631944698056764_8056764.m3u8
+(Physics) Lecture :- 18 विविध ( Miscellaneous):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4607412/176364919528428056764/176364919528428056764_8056764.m3u8
+(Physics) Lecture:- 01 इकाई और आयाम {Unit and Dimension}:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/709575036541372900.pdf
+(Physics) Lecture:- 02 यांत्रिकी (Mechanics){गति का नियम}:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/11728723166115084.pdf
+(Physics) Lecture:- 03 यांत्रिकी (Mechanics) वृत्तीय गति न्यूटन का नियम:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/478942217507931300.pdf
+(Physics) Lecture:- 04 यांत्रिकी (Mechanics) {गुरुत्वाकर्षण बल} {दोलन गति}:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/126357217973117220.pdf
+(Physics) Lecture:- 05 यांत्रिकी (Mechanics){दोलन गति}:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/615221548983764200.pdf
+(Physics) Lecture:- 06 कार्य, ऊर्जा तथा शक्ति {घर्षण बल}:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/754561197814214800.pdf
+(Physics) Lecture:- 07 (पदार्थ के यांत्रिक गुण ) पृष्ठ तनाव केशिकत्व या केशिका क्रिया प्रतिबल:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/361685087462697000.pdf
+(Physics) Lecture:- 08 (प्रकाश) Light  प्रकाश का परावर्तन दर्पण:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/378981828344835500.pdf
+(Physics) Lecture :- 09 प्रकाश (Light) प्रकाश का अपवर्तन लेंस:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/556218462401795260.pdf
+(Physics) Lecture :- 10 प्रकाश (Light) {लेंस, मानव नेत्र और नेत्र दोष}:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/249998255547592480.pdf
+(Physics) Lecture :- 11 प्रकाश( light) वर्ण-विक्षेपण विवर्तन व्यतिकरण प्रकीर्णन प्रकाश का ध्रुवण:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/853699620527431400.pdf
+(Physics) Lecture :- 12 विद्युत चुंबकीय तरंग तथा ध्वनि तरंग:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/828826815120356600.pdf
+(Physics) Lecture :- 13 ध्वनि तरंग ऊष्मा:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/103992738427427920.pdf
+(Physics) Lecture :- 14 ऊष्मा &ताप( Heat and temperature):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/329723625790711700.pdf
+(Physics) Lecture :- 15 ऊष्मा & विद्युत धारा:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/201071114240315230.pdf
+(Physics) Lecture :- 16 विद्युत धारा और चुंबकत्व:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/317002020342094900.pdf
+(Physics) Lecture :- 17 चुंबकत्व और आधुनिक भौतिकी:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/184861655853251420.pdf
+(Physics) Lecture :- 18 विविध ( Miscellaneous):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/890410502562067800.pdf
+(Bihar Special) Lecture 01 :- बिहार : सामान्य परिचय (Bihar: General Introduction):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4635555/176638275531529630588/176638275531529630588_9630588.m3u8
+(Bihar Special) Lecture 02 :- बिहार का भूगोल {Geography of Bihar}:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4636526/176646871799239630588/176646871799239630588_9630588.m3u8
+(Bihar Special) Lecture 03 :- बिहार का भूगोल {Geography of Bihar}, Part - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4638988/176664107595279630588/176664107595279630588_9630588.m3u8
+(Bihar Special) Lecture 04 :- बिहार का भूगोल {Geography of Bihar}, Part - 03:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4639760/176672903692449630588/176672903692449630588_9630588.m3u8
+(Bihar Special) Lecture 01 :- बिहार : सामान्य परिचय (Bihar: General Introduction):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/195443819661876200.pdf
+(Bihar Special) Lecture 02 :- बिहार का भूगोल {Geography of Bihar}:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/731516919638516700.pdf
+(Bihar Special) Lecture 03 :- बिहार का भूगोल {Geography of Bihar}, Part - 02:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/884918053700051500.pdf
+(Bihar Special) Lecture 05 :- बिहार का इतिहास {History of Bihar}:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4649403/176775924080169630588/176775924080169630588_9630588.m3u8
+(Bihar Special) Lecture 06 :- बिहार का इतिहास {History of Bihar}, Part - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4649766/176777369638729630588/176777369638729630588_9630588.m3u8
+(Bihar Special) Lecture 07 :- बिहार का इतिहास {History of Bihar}, Part - 03:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4651026/176784752369839630588/176784752369839630588_9630588.m3u8
+(Bihar Special) Lecture 08 :- बिहार का आधुनिक इतिहास{Modern History Of Bihar}:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4653030/176793303762049630588/176793303762049630588_9630588.m3u8
+(Bihar Special) Lecture 09 :- बिहार का आधुनिक इतिहास{Modern History Of Bihar}, Part - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4654273/176802316031569630588/176802316031569630588_9630588.m3u8
+(Bihar Special) Lecture 04 :- बिहार का भूगोल {Geography of Bihar}, Part - 03:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/744038998670022800.pdf
+(Bihar Special) Lecture 05 :- बिहार का इतिहास {History of Bihar}:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/682930489683856500.pdf
+(Bihar Special) Lecture 07 :- बिहार का इतिहास {History of Bihar}, Part - 03:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/42723097975367730.pdf
+(Bihar Special) Lecture 06 :- बिहार का इतिहास {History of Bihar}, Part - 02:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/479233317362828600.pdf
+(Bihar Special) Lecture 08 :- बिहार का आधुनिक इतिहास{Modern History Of Bihar}:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/894252543774026900.pdf
+(Bihar Special) Lecture 09 :- बिहार का आधुनिक इतिहास{Modern History Of Bihar}, Part - 02:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/107359325443685490.pdf
+(Bihar Special) Lecture 10  :- बिहार का राजकीय व्यवस्था:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4524666/175566248156064265510/175566248156064265510_4265510.m3u8
+(Bihar Special) Lecture 11 :- बिहार की अर्थव्यवस्था:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4525863/175575091732104265510/175575091732104265510_4265510.m3u8
+(Medieval History) Lecture 01 :- भारत पर मुस्लिम आक्रमण:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4619207/176483839196118864496/176483839196118864496_8864496.m3u8
+(Medieval History) Lecture 02 :- दिल्ली सल्तनत (गुलाम वंश):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4622209/176518355357198864496/176518355357198864496_8864496.m3u8
+(Medieval History) Lecture 03 :- दिल्ली सल्तनत (गुलाम वंश)  Part - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4623352/176526971263578864496/176526971263578864496_8864496.m3u8
+(Medieval History) Lecture 04 :- खिलजी वंश:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4624400/176535531178513100079/176535531178513100079_3100079.m3u8
+(Medieval History) Lecture 05 :- तुगलक वंश:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4625695/176544154663548864496/176544154663548864496_8864496.m3u8
+(Medieval History) Lecture 06 :- तुगलक वंश Part - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4626903/176552733626188864496/176552733626188864496_8864496.m3u8
+(Medieval History) Lecture 07 :- भक्ति आंदोलन:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4628845/176578708644768864496/176578708644768864496_8864496.m3u8
+(Medieval History) Lecture 08 :- भक्ति एवं सूफी आंदोलन:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4630136/176587394663858864496/176587394663858864496_8864496.m3u8
+(Medieval History) Lecture 09 :- विजयनगर साम्राज्य:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4631387/176596034596528864496/176596034596528864496_8864496.m3u8
+(Medieval History) Lecture 10 :- बहमनी साम्राज्य:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4632718/176604583650638864496/176604583650638864496_8864496.m3u8
+(Medieval History) Lecture 11 :- सिक्ख धर्म:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4633826/176613158329798864496/176613158329798864496_8864496.m3u8
+(Medieval History) Lecture 12 :- मुग़ल वंश पार्ट - 01:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4635753/176639126299766702240/176639126299766702240_6702240.m3u8
+(Medieval History) Lecture 01 :- भारत पर मुस्लिम आक्रमण:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/713882984849989600.pdf
+(Medieval History) Lecture 02 :- दिल्ली सल्तनत (गुलाम वंश):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/432875427545436500.pdf
+(Medieval History) Lecture 03 :- दिल्ली सल्तनत (गुलाम वंश) Part - 02:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/659515468854478200.pdf
+(Medieval History) Lecture 04 :- खिलजी वंश:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/255555456728678620.pdf
+(Medieval History) Lecture 05 :- तुगलक वंश:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/606450276886598700.pdf
+(Medieval History) Lecture 06 :- तुगलक वंश Part - 02:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/250919083948251870.pdf
+(Medieval History) Lecture 13 :- मुग़ल वंश (हुमायूँ):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4636845/176647672127563100079/176647672127563100079_3100079.m3u8
+(Medieval History) Lecture 07 :- भक्ति आंदोलन:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/205487299514584400.pdf
+(Medieval History) Lecture 08 :- भक्ति एवं सूफी आंदोलन:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/309548425864078700.pdf
+(Medieval History) Lecture 09 :- विजयनगर साम्राज्य:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/685479536641610500.pdf
+(Medieval History) Lecture 10 :- बहमनी साम्राज्य:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/823580647799097700.pdf
+(Medieval History) Lecture 14 :- सूर वंश (शेरशाह सूरी):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4638025/176656197357013100079/176656197357013100079_3100079.m3u8
+(Medieval History) Lecture 11 :- सिक्ख धर्म:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/489353185659379400.pdf
+(Medieval History) Lecture 12 :- मुग़ल वंश पार्ट - 01:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/377676965787932860.pdf
+(Medieval History) Lecture 13 :- मुग़ल वंश (हुमायूँ):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/347063954376907400.pdf
+(Medieval History) Lecture 14 :- सूर वंश (शेरशाह सूरी):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/282570762781641700.pdf
+(Medieval History) Lecture 15 :- शेरशाह सूरी एवं अकबर:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4640019/176673744444363100079/176673744444363100079_3100079.m3u8
+(Medieval History) Lecture 16 :- अकबर और जहाँगीर:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4641944/176699603388023100079/176699603388023100079_3100079.m3u8
+(Medieval History) Lecture 17 :- जहाँगीर:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4643036/176708262761073100079/176708262761073100079_3100079.m3u8
+(Medieval History) Lecture 18 :- शाहजहां, औरंगजेब एवं मराठा:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4645741/176734470348713100079/176734470348713100079_3100079.m3u8
+(Medieval History) Lecture 15 :- शेरशाह सूरी एवं अकबर:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/449036690763049900.pdf
+(Medieval History) Lecture 16 :- अकबर और जहाँगीर:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/818762050461112400.pdf
+(Medieval History) Lecture 17 :- जहाँगीर:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/177128470911564960.pdf
+(Medieval History) Lecture 18 :- शाहजहां, औरंगजेब एवं मराठा:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/369155866179723600.pdf
+(Biology) Lecture 01 :- Classification of organisms (जीवों का वर्गीकरण):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/482149316453635200.pdf
+(Biology) Lecture 02 :- Cell Biology:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/479523416567511740.pdf
+(Biology) Lecture 03 :- Cell (कोशिका) Part-02:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/592133102776106500.pdf
+(Biology) Lecture 04 :- कोशिका विभाजन ( cell division):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/178963208216733920.pdf
+(Biology) Lecture 05 :- पादप ऊतक ( plant Tissue):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/511230489582812900.pdf
+(Biology) Lecture 06 :- जन्तु ऊतक Animal tissue:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/181788602468787550.pdf
+(Biology) Lecture 07 :- Human Blood (मानव रक्त):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/352193305398433400.pdf
+(Biology) Lecture 08 :- Human Heart (मानव हृदय):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/642060529577107800.pdf
+(Biology) Lecture 09 :- मानव अंतःस्रावी तंत्र( Human Endocrine system):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/692565023272165600.pdf
+(Biology) Lecture 10 :- मानव अंतःस्रावी तंत्र( Human Endocrine system) Part - 02:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/332427185137925500.pdf
+(Biology) Lecture 11 :- मानव कंकाल तंत्र( Human skeletal System):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/720930090188997800.pdf
+(Biology) Lecture 12 :- मानव पाचन तंत्र(Human digestive system ):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/479802034426166900.pdf
+(Biology) Lecture 13 :- मानव पाचन तंत्र Human digestive system part - 02:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/253613805925453980.pdf
+(Biology) Lecture 14 :- पोषक तत्व( Nutrients):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/467187774582508900.pdf
+(Biology) Lecture 15 :- मानव उत्सर्जन तंत्र( Human excretory system):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/477869563588759360.pdf
+(Biology) Lecture 16 :- मानव श्वसन तंत्र ( Human Respiratory system):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/171734427035417380.pdf
+(Biology) Lecture 17 :- मानव तंत्रिका तंत्र ( Human nervous system):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/314487415466305600.pdf
+(Biology) Lecture 18 :- जंतु जगत (Animal Kingdom):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/861899916539235800.pdf
+(Biology) Lecture 19 :- जंतु जगत (Animal Kingdom)/भाग -2:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/312983523500379900.pdf
+(Biology) Lecture 20 :- पादप जगत (Plant Kingdom):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/107941619061892350.pdf
+(Biology) Lecture 21 :- पादप जनन ( Plant Reproduction):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/374839959095094800.pdf
+(Biology) Lecture 22 :- Plant Hormone:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/184145164649254370.pdf
+(Biology) Lecture 23 :- पादप आकारिकी (Plant Morphology):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/456551409639117600.pdf
+(Biology) Lecture 24 :- मानव रोग (Human Diseases):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/890229102250742300.pdf
+(Biology) Lecture 01 :- Classification of organisms (जीवों का वर्गीकरण):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4610362/176399530016618056764/176399530016618056764_8056764.m3u8
+(Biology) Lecture 02 :- Cell (कोशिका):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4613767/176425512437828056764/176425512437828056764_8056764.m3u8
+(Biology) Lecture 03 :- Cell (कोशिका) Part-02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4617652/176468590561588056764/176468590561588056764_8056764.m3u8
+(Biology) Lecture 04 :- कोशिका विभाजन ( cell division):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4622785/176520530143718056764/176520530143718056764_8056764.m3u8
+(Biology) Lecture 05 :- पादप ऊतक ( plant Tissue):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4623707/176528358616028056764/176528358616028056764_8056764.m3u8
+(Biology) Lecture 06 :- जन्तु ऊतक (Animal tissue):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4625109/176537852742518056764/176537852742518056764_8056764.m3u8
+(Biology) Lecture 07 :- Human Blood (मानव रक्त):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4626247/176546480199048056764/176546480199048056764_8056764.m3u8
+(Biology) Lecture 08 :- Human Heart (मानव हृदय):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4629435/176580928776058056764/176580928776058056764_8056764.m3u8
+(Biology) Lecture 09 :- मानव अंतःस्रावी तंत्र( Human Endocrine system):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4630772/176589587047448056764/176589587047448056764_8056764.m3u8
+(Biology) Lecture 10 :- मानव अंतःस्रावी तंत्र( Human Endocrine system) Part - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4631968/176598333163618056764/176598333163618056764_8056764.m3u8
+(Biology) Lecture 11 :- मानव कंकाल तंत्र( Human skeletal System):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4633324/176606866864108056764/176606866864108056764_8056764.m3u8
+(Biology) Lecture 12 :- मानव पाचन तंत्र(Human digestive system ):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4636215/176641586526168056764/176641586526168056764_8056764.m3u8
+(Biology) Lecture 13 :- मानव पाचन तंत्र Human digestive system part - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4640608/176676131667008056764/176676131667008056764_8056764.m3u8
+(Biology) Lecture 14 :- पोषक तत्व( Nutrients):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4642399/176702026826198056764/176702026826198056764_8056764.m3u8
+(Biology) Lecture 15 :-  मानव उत्सर्जन तंत्र( Human excretory system):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4643616/176710723235598056764/176710723235598056764_8056764.m3u8
+(Biology) Lecture 16 :- मानव श्वसन तंत्र ( Human Respiratory system):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4646134/176736668885478056764/176736668885478056764_8056764.m3u8
+(Biology) Lecture 17 :- मानव तंत्रिका तंत्र ( Human nervous system):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4646722/176744392214828056764/176744392214828056764_8056764.m3u8
+(Biology) Lecture 18 :- जंतु जगत (Animal Kingdom):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4648169/176762586465818056764/176762586465818056764_8056764.m3u8
+(Biology) Lecture 19 :- जंतु जगत (Animal Kingdom)/भाग -2:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4649227/176771132242358056764/176771132242358056764_8056764.m3u8
+(Biology) Lecture 20 :- पादप जगत (Plant Kingdom):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4650708/176779674566488056764/176779674566488056764_8056764.m3u8
+(Biology) Lecture 21 :- पादप जनन ( Plant Reproduction):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4652851/176788513586548056764/176788513586548056764_8056764.m3u8
+(Biology) Lecture 22 :- Plant Hormone:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4659422/176848898775388056764/176848898775388056764_8056764.m3u8
+(Biology) Lecture 23 :- पादप आकारिकी (Plant Morphology):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4660056/176855981961468056764/176855981961468056764_8056764.m3u8
+(Biology) Lecture 24 :- मानव रोग  (Human Diseases):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4661173/176866125059308056764/176866125059308056764_8056764.m3u8
+(Biology) Lecture 25 :- जैव विकास & आनुवंशिकी {Genetics & Evolution}:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4663769/176892231429718056764/176892231429718056764_8056764.m3u8
+(Biology) lecture -26 विविध( Miscellaneous):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4672857/176993585449088056764/176993585449088056764_8056764.m3u8
+(Biology) Lecture 25 :- जैव विकास & आनुवंशिकी {Genetics & Evolution}:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/404693201668884540.pdf
+(Biology) Lecture -26 विविध( Miscellaneous):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/639045355449412600.pdf
+(History) Lecture 50 - कांग्रेस का अधिवेशन:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4361326/174559774162765412234/174559774162765412234_5412234.m3u8
+(History) Lecture 51 - गवर्नर जनरल एवं वायसराय:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4362325/174576681558515412234/174576681558515412234_5412234.m3u8
+(Economics) Lecture :- 01 Introduction to Economy (अर्थव्‍यवस्‍था का परिचय):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/447839926979624700.pdf
+(Economics) Lecture :- 02 National Income (राष्ट्रीय आय):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/674920191672036400.pdf
+(Economics) Lecture 03 : Inflation (मुद्रा स्फ़ीति):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/422608043912252350.pdf
+(Economics) Lecture 04 : Monetary Policy (मौद्रिक नीति):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/890211430878158200.pdf
+(Economics) Lecture 05 : Banking in India (भारत में बैंकिंग):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/178984601944150820.pdf
+(Economics) Lecture 06 :- Banking and Poverty in India {भारत में बैंकिंग और गरीबी}:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/694284675342071900.pdf
+(Economics) Lecture 07 :- Poverty and Unemployment (गरीबी और बेरोजगारी):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/110958800175262540.pdf
+(Economics) Lecture 08 :- Taxation (कराधान):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/781714825722279200.pdf
+(Economics) Lecture 09 :- Fiscal Policy (राजकोषीय नीति):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/238408563272962270.pdf
+(Economics) Lecture 10 :- Niti Aayog and Five Year Plan (नीति आयोग और पंचवर्षीय योजना):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/249231735572429540.pdf
+(Economics) Lecture 11 :- Balance of Payment (भुगतान का संतुलन):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/570805255725585540.pdf
+(Economics) Lecture 12 :- FDI & FPI & Currency Exchange (एफडीआई और एफपीआई और मुद्रा विनिमय):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/302027263140485440.pdf
+(Economics) Lecture :- 01 Introduction to Economy (अर्थव्‍यवस्‍था का परिचय):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4578306/176046039031059680525/176046039031059680525_9680525.m3u8
+(Economics) Lecture :- 02 National Income (राष्ट्रीय आय):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4579313/176054789819969680525/176054789819969680525_9680525.m3u8
+(Economics) Lecture 03 : Inflation (मुद्रा स्फ़ीति):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4580310/176063280919479680525/176063280919479680525_9680525.m3u8
+(Economics) Lecture 04 : Monetary Policy (मौद्रिक नीति):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4581923/176106515492229680525/176106515492229680525_9680525.m3u8
+(Economics) Lecture 05 : Banking in India (भारत में बैंकिंग):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4582229/176115015478636597551/176115015478636597551_6597551.m3u8
+(Economics) Lecture 06 :- Banking and Poverty in India {भारत में बैंकिंग और गरीबी}:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4582554/176123789523709680525/176123789523709680525_9680525.m3u8
+(Economics) Lecture 07 :- Poverty and Unemployment (गरीबी और बेरोजगारी):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4583966/176140349333912389104/176140349333912389104_2389104.m3u8
+(Economics) Lecture 08 :- Taxation (कराधान):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4587382/17617581319891686599/17617581319891686599_686599.m3u8
+(Economics) Lecture 09 :- Fiscal Policy (राजकोषीय नीति):https://d1i3vm6evcjhiu.cloudfront.net/file_library/videos/vod_non_drm_ios/4589052/1761902501_9503326636533038/97733292779058980.m3u8
+(Economics) Lecture 10 :- Niti Aayog and Five Year Plan (नीति आयोग और पंचवर्षीय योजना):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4589560/176192997641409680525/176192997641409680525_9680525.m3u8
+(Economics) Lecture 11 :- Balance of Payment (भुगतान का संतुलन):https://d1i3vm6evcjhiu.cloudfront.net/file_library/videos/vod_non_drm_ios/4590346/1762072790_6123441446699013/306786061846576400.m3u8
+(Economics) Lecture 12 :- FDI & FPI & Currency Exchange (एफडीआई और एफपीआई और मुद्रा विनिमय):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4591394/176218848770389680525/176218848770389680525_9680525.m3u8
+(Modern History) Lecture 01 :- आधुनिक भारत का परिचय:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4577254/176041913822638864496/176041913822638864496_8864496.m3u8
+(Modern History) Lecture 02 :- यूरोपीय कंपनियों का आगमन:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4578529/176050706168328864496/176050706168328864496_8864496.m3u8
+(Modern History) Lecture 03 :- नवीन राज्यों का उदय (भाग – 01):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4579570/176059399971176597551/176059399971176597551_6597551.m3u8
+(Modern History) Lecture 04 :- ब्रिटिश औपनिवेशिक नीतियाँ:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4580542/176068010572966597551/176068010572966597551_6597551.m3u8
+(Modern History) Lecture 05 :- 1857 की क्रांति:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4581829/176102536189976597551/176102536189976597551_6597551.m3u8
+(Modern History) Lecture 06 :- जनजाति आंदोलन + किसान आंदोलन:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4581986/176111206054025666980/176111206054025666980_5666980.m3u8
+(Modern History) Lecture 07 :- भारतीय राज्‍य एवं ब्रिटिश नीतियां:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4582319/176119815629195666980/176119815629195666980_5666980.m3u8
+(Modern History) Lecture 02 :- यूरोपीय कंपनियों का आगमन:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/110181208528522540.pdf
+(Modern History) Lecture 08 :- ब्रिटिश नीतियां:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4582748/176128670123778864496/176128670123778864496_8864496.m3u8
+(Modern History) Lecture 09 :-  ब्रिटिश नीतियां एवं 1857 की क्रांति:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4586687/176171779143415143303/176171779143415143303_5143303.m3u8
+(Modern History) Lecture 03 :- नवीन राज्यों का उदय (भाग – 01):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/547369590363855000.pdf
+(Modern History) Lecture 04 :- ब्रिटिश औपनिवेशिक नीतियाँ:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/542350360139237500.pdf
+(Modern History) Lecture 05 :- नए राज्यों का उदय (भाग – 02):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/51785105997577144.pdf
+(Modern History) Lecture 06 :- नए राज्यों का उदय (भाग – 03):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/221768127257568300.pdf
+(Modern History) Lecture 07 :- भारतीय राज्‍य एवं ब्रिटिश नीतियां:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/131904319552530060.pdf
+(Modern History) Lecture 08 :- ब्रिटिश नीतियां:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/6671707841927310.pdf
+(Modern History) Lecture 10 :- किसान विद्रोह:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4587604/176180385258493100079/176180385258493100079_3100079.m3u8
+(Modern History) Lecture 11 :- जनजातीय विद्रोह:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4588849/176189356589885143303/176189356589885143303_5143303.m3u8
+(Modern History) Lecture 09 :- ब्रिटिश नीतियां एवं 1857 की क्रांति:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/795272944716923100.pdf
+(Modern History) Lecture 12 :- जनजातीय विद्रोह भाग-02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4590687/176214961682408864496/176214961682408864496_8864496.m3u8
+(Modern History) Lecture 10 :- किसान विद्रोह:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/444928092138540860.pdf
+(Modern History) Lecture 11 :- जनजातीय विद्रोह:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/370548707735248500.pdf
+(Modern History) Lecture 12 :- जनजातीय विद्रोह भाग-02:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/199277122998372220.pdf
+(Modern History) Lecture :- 13 सामाजिक धार्मिक आंदोलन:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4592749/176232214944109630588/176232214944109630588_9630588.m3u8
+(Modern History) Lecture :- 14 सामाजिक धार्मिक आंदोलन भाग-02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4593734/176240781566439630588/176240781566439630588_9630588.m3u8
+(Modern History) Lecture :- 13 सामाजिक धार्मिक आंदोलन:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/175774392501185920.pdf
+(Modern History) Lecture 15 :- कांग्रेस और स्वतंत्रता आंदोलन:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4594938/176249470251889630588/176249470251889630588_9630588.m3u8
+(Modern History) Lecture 16 :- क्रांतिकारी आंदोलन:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4595858/176257251459039630588/176257251459039630588_9630588.m3u8
+(Modern History) Lecture :- 14 सामाजिक धार्मिक आंदोलन भाग-02:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/482211960275870340.pdf
+(Modern History) Lecture 17 :- गांधीवादी चरण:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4601255/176303707695669630588/176303707695669630588_9630588.m3u8
+(Modern History) Lecture 15 :- कांग्रेस और स्वतंत्रता आंदोलन:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/698232412422737400.pdf
+(Modern History) Lecture 16 :- क्रांतिकारी आंदोलन:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/396507190942989900.pdf
+(Modern History) Lecture 18 :- गांधीवादी चरण Part - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4602184/176312280891399630588/176312280891399630588_9630588.m3u8
+(Modern History) Lecture 19 :- गांधीवादी चरण Part - 03:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4602982/176321078839909630588/176321078839909630588_9630588.m3u8
+(Modern History) Lecture 17 :- गांधीवादी चरण:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/59503115522623990.pdf
+(Modern History) Lecture 18 :- गांधीवादी चरण Part - 02:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/604643078330172800.pdf
+(Modern History) Lecture 19 :- गांधीवादी चरण Part - 03:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/749477774393731600.pdf
+(Modern History) Lecture 20 :- गांधीवादी चरण Part - 04:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4603304/176329564246159630588/176329564246159630588_9630588.m3u8
+(Modern History) Lecture 20 :- गांधीवादी चरण Part - 04:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/172309128904894600.pdf
+(Modern History) Lecture 50 - कांग्रेस का अधिवेशन:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/454524641326987260.pdf
+(Modern History) Lecture 51 - गवर्नर जनरल एवं वायसराय:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/266385000583207420.pdf
+(Reasoning) Lecture 01 :-  Coding Decoding:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4562495/175914729729598864496/175914729729598864496_8864496.m3u8
+(Reasoning) Lecture 02 :- Coding Decoding:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4563603/175923402617163100079/175923402617163100079_3100079.m3u8
+(Reasoning) Lecture 03 :- Number Coding:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4566341/175949418514116597551/175949418514116597551_6597551.m3u8
+(Reasoning) Lecture 04 :- Alphabetical series:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4569395/175975228926238056764/175975228926238056764_8056764.m3u8
+(Reasoning) Lecture 05 :- Alphabetical series Part-02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4570610/175983860160198864496/175983860160198864496_8864496.m3u8
+(Reasoning) Lecture 06 :- Alphabetical letter repeated series:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4572028/175992503618996597551/175992503618996597551_6597551.m3u8
+(Reasoning) Lecture 07 :- Blood Relation:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4573233/176001146574858864496/176001146574858864496_8864496.m3u8
+(Reasoning) Lecture 08 :- Blood relation Part 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4574732/176009788718328864496/176009788718328864496_8864496.m3u8
+(Reasoning) Lecture 09 :- Coded blood relation:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4576767/176035592436048864496/176035592436048864496_8864496.m3u8
+(Reasoning) Lecture 10 :- Ranking:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4577784/176044354572888864496/176044354572888864496_8864496.m3u8
+(Reasoning) Lecture 11 :- Ranking - Part 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4580209/176062348074198864496/176062348074198864496_8864496.m3u8
+(Reasoning) Lecture 12 :- DIRECTION:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4581109/176070818119676597551/176070818119676597551_6597551.m3u8
+(Reasoning) Lecture 13 :- DIRECTION PART - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4583230/17613182428942686599/17613182428942686599_686599.m3u8
+(Reasoning) Lecture 14 :- Calendar:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4589455/176191963980622389104/176191963980622389104_2389104.m3u8
+(Reasoning) Lecture 15 :- Calendar - Part 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4590127/176200487897622389104/176200487897622389104_2389104.m3u8
+(Reasoning) Lecture 16 :- Clock:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4591278/176217888447232389104/176217888447232389104_2389104.m3u8
+(Reasoning) Lecture :- 17 Clock And syllogism:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4593192/176234421537562389104/176234421537562389104_2389104.m3u8
+(Reasoning) Lecture 18 :-  syllogism Part - 01:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4595694/176252436695722389104/176252436695722389104_2389104.m3u8
+(Reasoning) Lecture 19 :- syllogism Part - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4600282/176295713088392389104/176295713088392389104_2389104.m3u8
+(Reasoning) Lecture 20 :- Syllogism and venn diagram:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4602299/176312901781412389104/176312901781412389104_2389104.m3u8
+(Reasoning) Lecture 21 :- Classification:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4605161/176346758221368864496/176346758221368864496_8864496.m3u8
+(Reasoning) Lecture 22 :- Classification Part - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4606249/176355410989092389104/176355410989092389104_2389104.m3u8
+(Reasoning) Lecture 23 :- ANALOGY:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4607223/176363880191298864496/176363880191298864496_8864496.m3u8
+(Reasoning) Lecture 24 :- ANALOGY Part - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4614712/176433574258188864496/176433574258188864496_8864496.m3u8
+(Reasoning) Lecture 25 :- Number series:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4615537/176442543920312389104/176442543920312389104_2389104.m3u8
+(Reasoning) Lecture 26 :- Number series Part - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4616635/176459821275252389104/176459821275252389104_2389104.m3u8
+(Reasoning) Lecture 27 :- Dice:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4618662/176477315570382389104/176477315570382389104_2389104.m3u8
+(Reasoning) Lecture 28 :- Dice Part - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4619449/176485093446032389104/176485093446032389104_2389104.m3u8
+(Reasoning) Lecture 29 :- Seating arrangement:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4620478/176493656456612389104/176493656456612389104_2389104.m3u8
+(Reasoning) Lecture 30 :- Seating arrangement Part - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4622760/176520368180288864496/176520368180288864496_8864496.m3u8
+(Reasoning) Lecture 31 :- Mirror Image &  Water Image:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4624898/176536845834342389104/176536845834342389104_2389104.m3u8
+(Reasoning) Lecture 32 :- Paper Folding:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4626052/176545531589202389104/176545531589202389104_2389104.m3u8
+(Reasoning) Lecture 33 :- Statement, Argument, Assumption:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4627227/176554136129482389104/176554136129482389104_2389104.m3u8
+(Reasoning) Lecture 34 :- Statement conclusion, course of action:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4629248/176580111883388864496/176580111883388864496_8864496.m3u8
+(Reasoning) Lecture 35 :- Inference , Cause and Effect:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4630526/176588659928798864496/176588659928798864496_8864496.m3u8
+(Reasoning) Lecture 36 :- Inequalities..:https://d1i3vm6evcjhiu.cloudfront.net/file_library/videos/vod_non_drm_ios/4636004/1766403967_5088550869964621/372843158235180600.m3u8
+(Reasoning) Lecture 37 :- Counting of Figures:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4633058/176605919599118864496/176605919599118864496_8864496.m3u8
+(Reasoning) Lecture 38 :- Counting of Figures part - 02..:https://d1i3vm6evcjhiu.cloudfront.net/file_library/videos/vod_non_drm_ios/4636205/1766414998_6920785811266753/775164511750870000.m3u8
+(Reasoning) Lecture 39 :- Figure counting & Figure series:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4637305/176649173730073100079/176649173730073100079_3100079.m3u8
+(Reasoning) Lecture 40 :- Embedded figure:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4638596/176657927132923100079/176657927132923100079_3100079.m3u8
+(Reasoning) Lecture 41 :- Puzzles Part - 01:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4639395/176666540238363100079/176666540238363100079_3100079.m3u8
+(Reasoning) Lecture 42 :- Puzzles Part - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4640432/176675117118813100079/176675117118813100079_3100079.m3u8
+(Reasoning) Lecture 43 :- Cubes:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4641121/176683758245333100079/176683758245333100079_3100079.m3u8
+(Geography) Lecture 01 :- भारत की भू - वैज्ञानिक संरचना:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4529290/175610182832303100079/175610182832303100079_3100079.m3u8
+(Geography) Lecture 02 :- भारत की भू वैज्ञानिक संरचना भाग - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4530243/175618117889556702240/175618117889556702240_6702240.m3u8
+(Geography) Lecture 03 :- सागर/खाड़ी/गल्फ/चैनल/स्ट्रेट/इस्थमस/रामसेतु:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4532162/175628998842036702240/175628998842036702240_6702240.m3u8
+(Geography) Lecture 04 :- भारत के भौतिक प्रदेश या विभाजन:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4532883/175635520382176702240/175635520382176702240_6702240.m3u8
+(Geography) Lecture 05 :- भारत के भौतिक प्रदेश या विभाजन (हिमालय):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4534063/175644138935786702240/175644138935786702240_6702240.m3u8
+(Geography) Lecture 06 :- भारत के भौतिक प्रदेश या विभाजन (भारत का प्रायद्वीपीय पठार):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4536082/175670002446286702240/175670002446286702240_6702240.m3u8
+(Geography) Lecture 07 :- भारत के भौतिक प्रदेश या विभाजन (पूर्वी घाट):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4537150/175678549397056702240/175678549397056702240_6702240.m3u8
+(Geography) Lecture 08 :- भारत के भौतिक प्रदेश या विभाजन (द्वीप):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4538369/175687227614336702240/175687227614336702240_6702240.m3u8
+(Geography) Lecture 09 :- भारत की नदियां (हिमालय की नदियां):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4539941/175695950812916702240/175695950812916702240_6702240.m3u8
+(Geography) Lecture 10 :- 10. भारत की नदियां (प्रायद्वीपीय भारत की नदियां):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4542089/175705481663546702240/175705481663546702240_6702240.m3u8
+(Geography) Lecture 11 :- बांध, नदी परियोजना, जलप्रपात:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4543542/175730584953116702240/175730584953116702240_6702240.m3u8
+(Geography) Lecture 12 :- मृदा एवं कृषि:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4544450/175739122923893100079/175739122923893100079_3100079.m3u8
+(Geography) Lecture 13 :- वन एवं खेती:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4545448/175747854198273100079/175747854198273100079_3100079.m3u8
+(Geography) Lecture 14 :-  खनिज, उद्योग, चट्टान, दर्रा, परिवहन :https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4546451/175756706288153100079/175756706288153100079_3100079.m3u8
+(Geography) Lecture 15 :- भारत की जलवायु भाग -01:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4547377/175765164829343100079/175765164829343100079_3100079.m3u8
+(Geography) Lecture 16 :- भारत की जलवायु -02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4549201/175790953963106702240/175790953963106702240_6702240.m3u8
+(Geography) Lecture 17 :- ब्रह्मांड:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4550172/175799710532113100079/175799710532113100079_3100079.m3u8
+(Geography) Lecture 18 :- सौर मंडल और ग्लोब: अक्षांश रेखा और देशांतर:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4551372/175808947446363100079/175808947446363100079_3100079.m3u8
+(Geography) Lecture :-19 भू आकृति वैज्ञानिक:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4552296/175817082095353100079/175817082095353100079_3100079.m3u8
+(Geography) Lecture-20 :-. सूनामी, ज्वालामुखी और समुद्र विज्ञान :https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4555295/175852315476083100079/175852315476083100079_3100079.m3u8
+(Geography) Lecture-: 21 वायुमंडल:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4556408/175861052125853100079/175861052125853100079_3100079.m3u8
+(Geography) Lecture-: 22 विश्व की जलवायु/पवन:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4558911/175878285173093100079/175878285173093100079_3100079.m3u8
+(Geography) Lecture 01 :- भारत की भू वैज्ञानिक संरचना:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/84148071793888750.pdf
+(Geography) Lecture - 02 भारत की भू वैज्ञानिक संरचना भाग -02:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/722506229005196400.pdf
+(Geography) Lecture:- 03 सागर/खाड़ी/गल्फ/चैनल/स्ट्रेट/इस्थमस/रामसेतु:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/243704063457818140.pdf
+(Geography) Lecture:- 04 भारत के भौतिक प्रदेश या विभाजन:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/22572994063876108.pdf
+(Geography) Lecture:- 05 भारत के भौतिक प्रदेश या विभाजन (हिमालय):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/126829733967472940.pdf
+(Geography) Lecuture:- 06 भारत के भौतिक प्रदेश या विभाजन (भारत का प्रायद्वीपीय पठार):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/105711465401641920.pdf
+(Geography) Lecture - 07 - भारत के भौतिक प्रदेश या विभाजन (पूर्वी घाट):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/366894852940451200.pdf
+(Geography) Lecture - 08  भारत के भौतिक प्रदेश या विभाजन (द्वीप):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/497137128497512060.pdf
+(Geography) Lecture 09 - भारत की नदियां (हिमालय की नदियां):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/679443107129769200.pdf
+(Geography) Lecture:- 10 भारत की नदियां (प्रायद्वीपीय भारत की नदियां):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/497648103152039100.pdf
+(Geography) Lecture - 11 बांध, नदी परियोजना, जलप्रपात:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/848888591964587500.pdf
+(Geography) Lecture 12 :- मृदा एवं कृषि:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/564990842673427100.pdf
+(Geography) Lecture 13 :- वन एवं खेती:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/327965540837049340.pdf
+(Geography) GEOGRAPHY FACTUAL NOTES -01:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/320022020258605300.pdf
+(Geography) GEOGRAPHY FACTUAL NOTES -02:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/192511195183330400.pdf
+(Geography) GEOGRAPHY FACTUAL NOTES - 03:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/154497777270054880.pdf
+(Geography) GEOGRAPHY FACTUAL NOTES - 04:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/546741906026425500.pdf
+(Geography) GEOGRAPHY FACTUAL NOTES - 05:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/392990100011277900.pdf
+(Geography) GEOGRAPHY FACTUAL NOTES - 06:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/392990100011277900.pdf
+(Geography) GEOGRAPHY FACTUAL NOTES - 07:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/392990100011277900.pdf
+(Geography) GEOGRAPHY FACTUAL NOTES - 08:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/23384906668021376.pdf
+(Geography) GEOGRAPHY FACTUAL NOTES - 09:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/719929568541711700.pdf
+(Geography) GEOGRAPHY FACTUAL NOTES - 10:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/111748902830687180.pdf
+(Geography) GEOGRAPHY FACTUAL NOTES - 11:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/37267945987178030.pdf
+(Geography) Lecture - 14 खनिज, उद्योग, चट्टान, दर्रा, परिवहन:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/829158191121563300.pdf
+(Geography) Lecture 15 :- भारत की जलवायु भाग -01:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/133590417725749470.pdf
+(Geography) Lecture 16 :-  भारत की जलवायु -02:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/421144957413979500.pdf
+(Geography) Lecture - 17 ब्रह्मांड:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/160958935102518340.pdf
+(Geography) Lecture - 18 सौर मंडल और ग्लोब: अक्षांश रेखा और देशांतर:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/670680625525987600.pdf
+(Geography) Lecture - 19 भू आकृति वैज्ञानिक:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/885872580918251500.pdf
+(Geography) Lecture -20 सूनामी, ज्वालामुखी और समुद्र विज्ञान:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/143296876490315840.pdf
+(Geography) Lecture -21 वायुमंडल:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/638173652441168500.pdf
+(Geography) Lecture - विश्व की जलवायु/पवन:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/217815219227257730.pdf
+(Polity) Lecture -: 01 संविधान का ऐतिहासिक पृष्ठभूमि:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4555839/175854943145053100079/175854943145053100079_3100079.m3u8
+(Polity) Lecture-: 02 संविधान का ऐतिहासिक पृष्ठभूमि भाग - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4557012/175863567744163100079/175863567744163100079_3100079.m3u8
+(Polity) Lecture 03 -: संविधान की ऐतिहासिक पृष्ठभूमि (अंतिम भाग):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4558448/175872229362623100079/175872229362623100079_3100079.m3u8
+(Polity) Lecture 04 -: संविधान का निर्माण:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4559515/175880852565343100079/175880852565343100079_3100079.m3u8
+(Polity) Lecture 05 -: संविधान का निर्माण  Part 2:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4560586/175889540963673100079/175889540963673100079_3100079.m3u8
+(Polity) Lecture 06 -: संविधान का निर्माण:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4562712/175915485755943100079/175915485755943100079_3100079.m3u8
+(Polity) Lecture 07 -: संविधान की विशेषताएं:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4563773/175924120043343100079/175924120043343100079_3100079.m3u8
+(Polity) Lecture 08 -: संविधान के स्त्रोत व अनुसूचियां:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4569520/175975901037268056764/175975901037268056764_8056764.m3u8
+(Polity) Lecture 09 -: संविधान की अनुसूचियां:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4570769/175984640864158056764/175984640864158056764_8056764.m3u8
+(Polity) Lecture 10 -: संविधान की अनुसूचियां ( अंतिम भाग):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4572224/175993146043828056764/175993146043828056764_8056764.m3u8
+(Polity) Lecture11 -: संविधान के भाग:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4573376/176001713013203100079/176001713013203100079_3100079.m3u8
+(Polity) Lecture 12 -: संविधान के भाग - 2:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4576948/176036368246123100079/176036368246123100079_3100079.m3u8
+(Polity) Lecture 13 -: आपातकाल:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4578124/176045019920693100079/176045019920693100079_3100079.m3u8
+(Polity) Lecture 14 -: आपातकाल भाग - 2:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4580096/176061683685233100079/176061683685233100079_3100079.m3u8
+(Polity) Lecture15 -: प्रस्तावना:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4581897/176104915736616597551/176104915736616597551_6597551.m3u8
+(Polity) Lecture 16 -:  प्रस्तावना - भाग 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4588220/176182464066308864496/176182464066308864496_8864496.m3u8
+(Polity) Lecture 17 -: संविधान का भाग I व  भाग II:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4589354/176191392988428864496/176191392988428864496_8864496.m3u8
+(Polity) Lecture 18 -:  मौलिक अधिकार-भाग 03:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4590086/176200068763458864496/176200068763458864496_8864496.m3u8
+(Polity) Lecture 19 -:  मौलिक अधिकार व राज्य के नीति निर्देशक तत्व:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4592214/176225931779998864496/176225931779998864496_8864496.m3u8
+(Polity) Lecture 20 -:  राज्य के नीति  निर्देशक तत्व + मौलिक  कर्तव्य:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4594678/176244604956228864496/176244604956228864496_8864496.m3u8
+(Polity) Lecture 21 -: राष्ट्रपति:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4597849/176277787591018864496/176277787591018864496_8864496.m3u8
+(Polity) Lecture 22 -: उपराष्ट्रपति व प्रधानमंत्री:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4599078/176286402523848864496/176286402523848864496_8864496.m3u8
+(Polity) Lecture 23 -: प्रधानमंत्री व मुख्यमंत्री:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4604018/176338275823348864496/176338275823348864496_8864496.m3u8
+(Polity) Lecture 24 -: संसदीय व्यवस्था:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4610232/176398760175078864496/176398760175078864496_8864496.m3u8
+(Polity) Lecture 25 :- संसदीय व्यवस्था - II:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4611329/176407358137478864496/176407358137478864496_8864496.m3u8
+(Polity) Lecture 26 :- संसदीय विधेयक  और  राज्यपाल:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4612435/176416035791678864496/176416035791678864496_8864496.m3u8
+(Polity) Lecture 27 :- संसदीय विधेयक + राज्यपाल भाग- 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4615412/176441897214798864496/176441897214798864496_8864496.m3u8
+(Polity) Lecture 28 :- स्थानीय सरकार - पंचायत:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4616436/176459053376098864496/176459053376098864496_8864496.m3u8
+(Polity) Lecture 29 :- संवैधानिक निकाय:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4617500/176467693580758864496/176467693580758864496_8864496.m3u8
+(Polity) Lecture 30 :- न्याय व्यवस्था:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4618432/176476172696648864496/176476172696648864496_8864496.m3u8
+(Polity) Lecture - 01 (संविधान की ऐतिहासिक पृष्‍ठभूमि):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/19166674751994540.pdf
+(Polity) Lecture - 02 (संविधान की ऐतिहासिक पृष्ठभूमि):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/749849189201218700.pdf
+(Polity) Lecture - 03 (भारत सरकार अधिनियम - 1858):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/26853098445936064.pdf
+(Polity) Lecture - 04 (भारत सरकार अधिनियम - 1935):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/675803856206622100.pdf
+(Polity) Lecture - 05 (कैबिनट मिशन प्‍लान  – 1946):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/91832455643138820.pdf
+(Polity) Lecture-06 संविधान का निर्माण:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/377839627847164160.pdf
+(Polity) Lecture-07 संविधान की विशेषतायें:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/841344649925130900.pdf
+(Polity) Lecture-08 संविधान के स्त्रोत व अनुसूचियां:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/183046796325975780.pdf
+(Polity) Lecture-09 संविधान की अनुसूचियां:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/225845498080147460.pdf
+(Polity) Lecture-10 संविधान की अनुसूचियां ( अंतिम भाग):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/770137225900535700.pdf
+(Polity) Lecture-11 संविधान के भाग:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/856207283965552900.pdf
+(Polity) Lecture-12 संविधान के भाग - 2:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/621356654404426200.pdf
+(Polity) Lecture-13 आपातकाल:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/520389143004855000.pdf
+(Polity) Lecture-14 आपातकाल भाग - 2:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/159265685230787140.pdf
+(Polity) Lecture-15 प्रस्तावना:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/120851261161312530.pdf
+(Polity) Lecture 16 -: प्रस्तावना + संविधान का भाग पहला:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/856192765734781300.pdf
+(Polity) Lecture 17 -: संविधान का भाग I व भाग II:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/627993395837942000.pdf
+(Polity) Lecture 18 -: मौलिक अधिकार-भाग 03:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/595480651803235500.pdf
+(Polity) Lecture 19 -: मौलिक अधिकार व राज्य के नीति निर्देशक तत्व:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/188294088248833660.pdf
+(Polity) Lecture 20 -: राज्य के नीति निर्देशक तत्व + मौलिक कर्तव्य:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/881364834753698700.pdf
+(Polity) Lecture 21 -: राष्ट्रपति:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/863578509631826600.pdf
+(Polity) Lecture 22 -: उपराष्ट्रपति व प्रधानमंत्री:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/741684292970139900.pdf
+(Polity) Lecture 23 -: प्रधानमंत्री व मुख्यमंत्री:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/333572104902063700.pdf
+(Polity) Lecture 24 -: संसदीय व्यवस्था:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/125022692057743710.pdf
+(Polity) Lecture 25 :- संसदीय व्यवस्था - II:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/869039677007087700.pdf
+(Polity) Lecture 26 :- संसदीय विधेयक और राज्यपाल:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/819910033964285700.pdf
+(Polity) Lecture 27 :- संसदीय विधेयक + राज्यपाल भाग- 02:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/249941012518280030.pdf
+(Polity) Lecture 28 :- स्थानीय सरकार - पंचायत:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/382470615229147460.pdf
+(Polity) Lecture 29 :- संवैधानिक निकाय:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/258440930340493380.pdf
+(Polity) Lecture 30 :- न्याय व्यवस्था:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/813307117777840100.pdf
+(Ancient History) Lecture-01 भारतीय इतिहास के स्त्रोत:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4555591/175853712119913100079/175853712119913100079_3100079.m3u8
+(Ancient History) Lecture-02 पाषाण युग:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4556658/175862375134193100079/175862375134193100079_3100079.m3u8
+(Ancient History) Lecture - 01 (पाषाण काल):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/783966420237228700.pdf
+(Ancient History) Lecture-03 पाषाण काल एवं ताम्र पाषाण काल:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4557762/175871184334113100079/175871184334113100079_3100079.m3u8
+(Ancient History) Lecture-04 सिंधु घाटी सभ्यता:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4559233/175879707151133100079/175879707151133100079_3100079.m3u8
+(Ancient History) Lecture-05  सिंधु घाटी सभ्यता पार्ट 2:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4560333/175888314850783100079/175888314850783100079_3100079.m3u8
+(Ancient History) Lecture - 02 (Stone Age पाषाण काल):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/347895298247038500.pdf
+(Ancient History) Lecture - 03 (पाषाण काल एवं ताम्र पाषाण काल):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/667307419344175400.pdf
+(Ancient History) Lecture - 04 (सिंधु घाटी सभ्यता):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/696696569526042100.pdf
+(Ancient History) Lecture-06 सिंधु घाटी सभ्यता पार्ट 3:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4562389/175914223735383100079/175914223735383100079_3100079.m3u8
+(Ancient History) Lecture - 05 (हड़प्‍पा सभ्‍यता):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/311614524798134000.pdf
+(Ancient History) Lecture-07 वैदिक संस्कृति भाग - 01 :https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4563445/175922859951168864496/175922859951168864496_8864496.m3u8
+(Ancient History) Lecture-08 वैदिक संस्कृति Part-02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4566166/175948714275547994895/175948714275547994895_7994895.m3u8
+(Ancient History) Lecture-06 सिंधु घाटी सभ्यता पार्ट 3:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/526025035789005300.pdf
+(Ancient History) Lecture-09 वैदिक संस्कृति Part-03:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4570509/175983453897667994895/175983453897667994895_7994895.m3u8
+(Ancient History) Lecture-07 वैदिक संस्कृति भाग - 01:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/142882787064120770.pdf
+(Ancient History) Lecture - 8 वैदिक संस्कृति भाग - 02 :https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/548759967428148000.pdf
+(Ancient History) Lecture-10  बौद्ध धर्म:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4571837/175991928571213100079/175991928571213100079_3100079.m3u8
+(Ancient History) Lecture-09 वैदिक संस्कृति Part-03:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/853404197664206800.pdf
+(Ancient History) Lecture-11 बौद्ध धर्म - Part 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4573094/176000574271543100079/176000574271543100079_3100079.m3u8
+(Ancient History) Lecture-10 बौद्ध धर्म:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/305479548499004860.pdf
+(Ancient History) Lecture-12 जैन धर्म:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4574605/176009248796193100079/176009248796193100079_3100079.m3u8
+(Ancient History) Lecture-11 बौद्ध धर्म - Part 02:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/203905678557757470.pdf
+(Ancient History) Lecture-12 जैन धर्म:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/742099785995894500.pdf
+(Ancient History) Lecture-13 जैन धर्म - भाग 2:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4576654/176035108179133100079/176035108179133100079_3100079.m3u8
+(Ancient History) Lecture-14 मगध और मौर्य वंश:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4577581/17604338492631686599/17604338492631686599_686599.m3u8
+(Ancient History) Lecture-13 जैन धर्म - भाग 2:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/323913908725162430.pdf
+(Ancient History) Lecture 15 :- मौर्य वंश, Part - 02:https://d1i3vm6evcjhiu.cloudfront.net/file_library/videos/vod_non_drm_ios/4579617/1760596066_1125099735626082/794836201940487700.m3u8
+(Ancient History) Lecture 16 :- मौर्य वंश, Part - 03:https://d1i3vm6evcjhiu.cloudfront.net/file_library/videos/vod_non_drm_ios/4581835/1761026761_5132770559901324/212975111826207170.m3u8
+(Ancient History) Lecture-14 मगध और मौर्य वंश:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/863748635531214700.pdf
+(Ancient History) Lecture-15 Maurya Dynasty:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/707161943090637200.pdf
+(Ancient History) Lecture 17 :- मौर्योत्तर काल:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4582092/176112287415098864496/176112287415098864496_8864496.m3u8
+(Ancient History) Lecture 16 :- मौर्य वंश, Part - 03:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/231825230493230940.pdf
+(Ancient History) Lecture 18 :- मौर्योत्तर एवं गुप्त काल:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4582861/176129489027978864496/176129489027978864496_8864496.m3u8
+(Ancient History) Lecture 17 :- मौर्योत्तर काल:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/303134158200427460.pdf
+(Ancient History) Lecture 19 :- गुप्त काल:https://d1i3vm6evcjhiu.cloudfront.net/file_library/videos/vod_non_drm_ios/4583630/1761383614_3247031247917399/738874004708918500.m3u8
+(Ancient History) Lecture 18 :- मौर्योत्तर एवं गुप्त काल:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/746151482663921800.pdf
+(Ancient History) Lecture 19 :- गुप्त काल:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/406218098380867100.pdf
+(Ancient History) Lecture 20 :- गुप्तोत्तर काल:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4589017/176190068928455523986/176190068928455523986_5523986.m3u8
+(Ancient History) Lecture 20 :- गुप्तोत्तर काल:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/120953767389589890.pdf
+(Ancient History) Lecture 21 :- पूर्व मध्यकालीन दक्षिण भारत:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4590873/176215855289008864496/176215855289008864496_8864496.m3u8
+(Ancient History) Lecture 21 :- पूर्व मध्यकालीन दक्षिण भारत:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/429682995599335000.pdf
+(Ancient History) Lecture 22 :- पूर्व मध्यकालीन उत्तर भारत:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4592980/176233164663808864496/176233164663808864496_8864496.m3u8
+(Ancient History) Lecture 22 :- पूर्व मध्यकालीन उत्तर भारत:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/711197066746084400.pdf
+(Special Sessions) Exam Special Tips By Praveen Sir:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4542163/175705982929215666980/175705982929215666980_5666980.m3u8
+(Science) "JEET BATCH ? " for BSSC CGL 4 2025 | BSSC CGL 4 Science Demo Class | Eduteria Classes:https://youtu.be/9xzYpGnZuWQ
+(Current Affairs) 25-AUG-DAILY CURRENT AFFAIRS:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/240456134898425470.pdf
+(Current Affairs) 26-AUG - DAILY CURRENT AFFAIRS:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/680815202981147300.pdf
+(Current Affairs) 27-AUG - DAILY CURRENT AFFAIRS:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/544149253211058900.pdf
+(Current Affairs) 28th Aug:-Daily Current Affairs:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/672328017417779500.pdf
+(Current Affairs) 29-AUG - DAILY CURRENT AFFAIRS:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/599367733057856900.pdf
+(Current Affairs) 30-AUG 2025 - DAILY CURRENT AFFAIRS:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/743909127115609500.pdf
+(Current Affairs) 01  September 2025 - DAILY CURRENT AFFAIRS:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/71750511509771370.pdf
+(Current Affairs) 02 September 2025 - DAILY CURRENT AFFAIRS:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/641691087283315800.pdf
+(Current Affairs)  (3 September.2025) Daily Current Affairs:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/846979547029013000.pdf
+(Current Affairs) 4 September.2025 (Daily Current Affairs) :https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/550076353546195100.pdf
+(Current Affairs) 05 September 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/481281882210051900.pdf
+(Current Affairs) 06 September 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/61806247993102984.pdf
+(Current Affairs) 08 September 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/378858542371523260.pdf
+(Current Affairs) 09 September 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/139320202617024000.pdf
+(Current Affairs) 10 September 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/342496786879703900.pdf
+(Current Affairs) 11 September 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/58934088327345540.pdf
+(Current Affairs) 12 September 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/328738595592507800.pdf
+(Current Affairs) 15 September 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/290070039128889660.pdf
+(Current Affairs) 16 September 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/140845890628299060.pdf
+(Current Affairs) 17 September 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/584769717183271400.pdf
+(Current Affairs) 18 September 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/399594212518575400.pdf
+(Current Affairs) 19 September 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/128725333317919040.pdf
+(Current Affairs) 20 September 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/198256191548681380.pdf
+(Current Affairs) 22 September 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/390216462967149100.pdf
+(Current Affairs) 23 September 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/347017146618234600.pdf
+(Current Affairs) 24 September 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/57865202649568420.pdf
+(Current Affairs) 25 September 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/148245920930487600.pdf
+(Current Affairs) 26 September 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/80050033401460240.pdf
+(Current Affairs) 27 September 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/110644406436610400.pdf
+(Current Affairs) 28 September 29 September  2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/175783925773250180.pdf
+(Current Affairs) 06 October 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/259101850951875550.pdf
+(Current Affairs) 07 October 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/400197524934006140.pdf
+(Current Affairs) 08 October 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/612725014023305100.pdf
+(Current Affairs) 09 October 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/762170727373072000.pdf
+(Current Affairs) 10 October 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/307320484204175360.pdf
+(Current Affairs) 11 October 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/150872698754787900.pdf
+(Current Affairs) 13 October 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/36915891616976780.pdf
+(Current Affairs) 14 October 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/299986361376232700.pdf
+(Current Affairs) 15 October 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/18060933235407360.pdf
+(Current Affairs) 16 October 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/311577227621267100.pdf
+(Current Affairs) 17 October 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/394484797493896300.pdf
+(Current Affairs) 18 October 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/711682701967959800.pdf
+(Current Affairs) 23 October 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/763686379239703200.pdf
+(Current Affairs) 24 October 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/813662325167438100.pdf
+(Current Affairs) 29 October 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/807716026999011500.pdf
+(Current Affairs) 30 October 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/241953521188338240.pdf
+(Current Affairs) 31 October 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/344477199981723500.pdf
+(Current Affairs) 1 November 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/514743549979752700.pdf
+(Current Affairs) 3 November 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/774492056873897300.pdf
+(Current Affairs) 4 November 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/711434504135990700.pdf
+(Current Affairs) 5 November 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/472967408022630340.pdf
+(Current Affairs) 7 November 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/158059047785104860.pdf
+(Current Affairs) 8 November 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/867174327478490200.pdf
+(Current Affairs) 10 November 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/132268916324832620.pdf
+(Current Affairs) 11 November 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/754797807688016500.pdf
+(Current Affairs) 12 November 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/359051706433300500.pdf
+(Current Affairs) 13 November 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/382592395457190200.pdf
+(Current Affairs) 14 November 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/513991135214827400.pdf
+(Current Affairs) 17 November 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/473090578334945400.pdf
+(Current Affairs) 18 November 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/742457598636052900.pdf
+(Current Affairs) 19 November 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/829908157913557200.pdf
+(Current Affairs) 20 November 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/700210375451619300.pdf
+(Current Affairs) 21 November 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/380006027583362370.pdf
+(Current Affairs) 22 November 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/372451742010341250.pdf
+(Current Affairs) 24 November 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/295810481281297600.pdf
+(Current Affairs) 25 November 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/334190202771314050.pdf
+(Current Affairs) 26 November 2025 (Daily Current Affairs):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/133956587360423170.pdf
+(Current Affairs) Lecture 13 :- October Current Affairs ( Part-1) - English:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/14208868169447786.pdf
+(Current Affairs) Lecture 13 :- October Current Affairs ( Part-1) - Hindi:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/135582850935739900.pdf
+(Current Affairs) Lecture 01 :- August Current Affairs, Part 1:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4535830/175662184650648056764/175662184650648056764_8056764.m3u8
+(Current Affairs) Lecture 02 :- August Current Affairs, Part 2:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4543117/175716339723308056764/175716339723308056764_8056764.m3u8
+(Current Affairs) Lecture 01 :- August Current Affairs, Part 1 - Hindi:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/214363787014303300.pdf
+(Current Affairs) Lecture 01 :- August Current Affairs, Part 1 - English:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/735607789115256600.pdf
+(Current Affairs) Lecture 02 :- August Current Affairs, Part 2 - Hindi:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/588493642094505200.pdf
+(Current Affairs) Lecture 02 :- August Current Affairs, Part 2 - English:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/309760578085022850.pdf
+(Current Affairs) Lecture-03 August Current Affairs, Part 3:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4554843/175838115523079129085/175838115523079129085_9129085.m3u8
+(Current Affairs) Lecture-03 August Current Affairs, Part 3 Hindi:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/766855165190555400.pdf
+(Current Affairs) Lecture-03 August Current Affairs, Part 3 English:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/539282510760287400.pdf
+(Current Affairs) Lectutre-04 September Current Affairs (Part - 1) -2025:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4561653/175898817177674404294/175898817177674404294_4404294.m3u8
+(Current Affairs) Lectutre-05 September Current Affairs (Part - 2) -2025:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4570832/175985070123444404294/175985070123444404294_4404294.m3u8
+(Current Affairs) Lectutre-04 September Current Affairs (Part - 1) -2025- English:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/660860435637126000.pdf
+(Current Affairs) Lectutre-04 September Current Affairs (Part - 1) -2025 - Hindi:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/746334254248521100.pdf
+(Current Affairs) Lectutre-05 September Current Affairs (Part - 1) -2025 - Hindi:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/475272116373447200.pdf
+(Current Affairs) Lectutre-05 September Current Affairs (Part - 1) -2025 - English:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/758302233680606100.pdf
+(Current Affairs) Lecture 06 :- September Current Affairs (Part - 3) - 2025:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4575742/176019626717558056764/176019626717558056764_8056764.m3u8
+(Current Affairs)  September (Final) Current Affairs  -2025 - Hindi:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/388456562148850370.pdf
+(Current Affairs) September (Final) Current Affairs -2025 - English:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/820041112142828400.pdf
+(Current Affairs) Lecture 07 :-  October Current Affairs (Part - 1) - 2025:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4581608/176079577223798056764/176079577223798056764_8056764.m3u8
+(Current Affairs) Lecture 08 :- OCTOBER CURRENT AFFAIRS (PART-2) - 2025:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4596601/176261401729898056764/176261401729898056764_8056764.m3u8
+(Current Affairs) Lecture 09 :- OCTOBER CURRENT AFFAIRS (PART-3) - 2025:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4609206/176382257215138056764/176382257215138056764_8056764.m3u8
+(Current Affairs) NOVEMBER CURRENT AFFAIRS (PART-1) - 2025:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4629263/176580145854908056764/176580145854908056764_8056764.m3u8
+(Current Affairs) NOVEMBER CURRENT AFFAIRS (PART-2) - 2025:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4654158/176798046836458056764/176798046836458056764_8056764.m3u8
+(Current Affairs) DECEMBER CURRENT AFFAIRS (PART-1) - 2025:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4654806/176805752292148056764/176805752292148056764_8056764.m3u8
+(Current Affairs) DECEMBER CURRENT AFFAIRS (PART-2) - 2025:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4662648/176884130869578056764/176884130869578056764_8056764.m3u8
+(Current Affairs) December (Final) Current Affairs -2025 - English:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/777200743633187300.pdf
+(Current Affairs) December (Final) Current Affairs -2025 - Hindi:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/723953888248572000.pdf
+(Current Affairs) Lecture 14 :- JANUARY CURRENT AFFAIRS (PART-1) - 2026:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4694658/177191517744858056764/177191517744858056764_8056764.m3u8
+(Current Affairs) Lecture 15 :- JANUARY CURRENT AFFAIRS (PART-02) - 2026:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4699796/177227861222798056764/177227861222798056764_8056764.m3u8
+(Current Affairs) Lecture 16 :- FEBRUARY CURRENT AFFAIRS (PART-01) - 2026:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4711432/177364647187798056764/177364647187798056764_8056764.m3u8
+(Current Affairs) Lecture 17 :- FEBRUARY CURRENT AFFAIRS (PART-02) - 2026:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4728363/177495591339568056764/177495591339568056764_8056764.m3u8
+(Current Affairs) January (Final) Current Affairs -2026 - Hindi:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/305866651217565600.pdf
+(Current Affairs) January (Final) Current Affairs -2026 - English:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/862383612967891000.pdf
+(Current Affairs) Lecture 18 :- MARCH CURRENT AFFAIRS (PART-01) - 2026:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4747664/177694828835338056764/177694828835338056764_8056764.m3u8
+(Current Affairs) Lecture 19 :- MARCH CURRENT AFFAIRS (PART-02) - 2026:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4755044/177772653195158056764/177772653195158056764_8056764.m3u8
+(Current Affairs) Lecture 20 :- April Current Affairs Part-01:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4760404/177833801812608056764/177833801812608056764_8056764.m3u8
+(Current Affairs) Lecture 20 :- April Current Affairs Part-01:https://d1i3vm6evcjhiu.cloudfront.net/file_library/videos/vod_non_drm_ios/4760554/1778412078_1523173628546704/462573141703013900.m3u8
+(Current Affairs) Lecture 21 : - April Current Affairs (Part-2 ) -2026:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4765896/177894989915774617265/177894989915774617265_4617265.m3u8
+(Current Affairs) Lecture 22 : - April Current Affairs (Part-3 ) -2026:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4771467/177954701737658056764/177954701737658056764_8056764.m3u8
+(Current Affairs) MONTHLY MAGAZINE SEPTEMBER 2025 (HINDI):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/630006979525180000.pdf
+(Current Affairs) MONTHLY MAGAZINE OCTOBER 2025 (HINDI):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/882501480862667400.pdf
+(Current Affairs) MONTHLY MAGAZINE NOVEMBER 2025 (HINDI):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/416999985129548540.pdf
+(Current Affairs) MONTHLY MAGAZINE DECEMBER 2025 (HINDI):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/249877646804976770.pdf
+(Current Affairs) MONTHLY MAGAZINE JANUARY 2026 (HINDI):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/561901183954355500.pdf
+(Current Affairs) MONTHLY MAGAZINE FEBRUARY 2026 (HINDI):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/266660718172641500.pdf
+(Current Affairs) MONTHLY MAGAZINE MARCH 2026 (HINDI):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/281661540545319300.pdf
+(Maths & Reasoning) Lecture 01 :- Number System (संख्या पद्धति):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4530129/175613773527476702240/175613773527476702240_6702240.m3u8
+(Maths & Reasoning) Lecture 02 :- Number System (संख्या पद्धति) -  भाग 2:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4531509/175622531684158864496/175622531684158864496_8864496.m3u8
+(Maths & Reasoning) Lecture-03:- Number System, (संख्या पद्धति) -  भाग 3 (Divisibility) भाज्यता:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4532713/175631029516966702240/175631029516966702240_6702240.m3u8
+(Maths & Reasoning) Lecture 04:-  Number System (संख्या पद्धति) - भाग 4  शेषफल (Remainder):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4533873/175639682570846702240/175639682570846702240_6702240.m3u8
+(Maths & Reasoning) Lecture 05:- Number System, PART - 05,  (LCM लघुत्तम समापवर्त्य  HCF  महत्तम समापवर्तक) :https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4534947/175648316521286702240/175648316521286702240_6702240.m3u8
+(Maths & Reasoning) Lecture 06:- LCM लघुत्तम समापवर्त्य  HCF महत्तम समापवर्तक  Number System (संख्या पद्धति) - भाग 6:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4536998/175674200482708864496/175674200482708864496_8864496.m3u8
+(Maths & Reasoning) Lecture 07 :- LCM  लघुत्तम समापवर्त्य -  भाग 2:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4538261/175682869193438864496/175682869193438864496_8864496.m3u8
+(Maths & Reasoning) Lecture 08 :- संख्या पद्धति और सरलीकरण  (Number System & Simplification):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4541665/175700105865636702240/175700105865636702240_6702240.m3u8
+(Maths & Reasoning) Lecture 09 :-  सरलीकरण  Simplification:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4542620/175709203276283100079/175709203276283100079_3100079.m3u8
+(Maths & Reasoning) Lecture 11 :- संख्या पद्धति  (Number System) – इकाई अंक और गुणनखण्डों की संख्या (Unit Digit & Number of Factors) :https://d1i3vm6evcjhiu.cloudfront.net/file_library/videos/vod_non_drm_ios/4545140/1757421120_4706800520836949/799319934269386200.m3u8
+(Maths & Reasoning) Lecture 10 :- प्रतिशत Percentage:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4545332/175743546668253100079/175743546668253100079_3100079.m3u8
+(Maths & Reasoning) Lecture 12 :- प्रतिशत (Percentage) - भाग 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4546270/175751935679993100079/175751935679993100079_3100079.m3u8
+(Maths & Reasoning) Lecture 13 :- प्रतिशत (Percentage) — भाग 03:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4547251/175760893296453100079/175760893296453100079_3100079.m3u8
+(Maths & Reasoning) Lecture 14 :- प्रतिशत (Percentage) — भाग 04:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4548154/175769132648083100079/175769132648083100079_3100079.m3u8
+(Maths & Reasoning) Lecture 15 :- प्रतिशत (Percentage) — भाग 05:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4549978/175795178047913100079/175795178047913100079_3100079.m3u8
+(Maths & Reasoning) Lecture 16 :- अनुपात और समानुपात (Ratio & Proportion):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4551057/175803735160803100079/175803735160803100079_3100079.m3u8
+(Maths & Reasoning) Lecture 17 :- अनुपात और समानुपात (Ratio & Proportion) - भाग 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4552114/175812472941523100079/175812472941523100079_3100079.m3u8
+(Maths & Reasoning) Lecture 18 :-  मिश्रण और मिश्रण का अनुपात (Mixture & Alligation):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4553016/175821084058663100079/175821084058663100079_3100079.m3u8
+(Maths & Reasoning) Lecture19 :- अनुपात और मिश्रण (Ratio & Mixture):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4557484/175869631369513100079/175869631369513100079_3100079.m3u8
+(Maths & Reasoning) Lecture 20 :- लाभ और हानि (Profit and Loss:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4555935/175855611734673100079/175855611734673100079_3100079.m3u8
+(Maths & Reasoning) Lecture 21 :- लाभ और हानि (Profit and Loss - भाग 2:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4557114/175864308482143100079/175864308482143100079_3100079.m3u8
+(Maths & Reasoning) Lecture 22 :- छूट (Discount):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4558551/175872941764263100079/175872941764263100079_3100079.m3u8
+(Maths & Reasoning) Lecture 23 :- साधारण ब्याज (Simple Interest):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4559340/175880182155288864496/175880182155288864496_8864496.m3u8
+(Maths & Reasoning) Lecture 24 :- साधारण ब्याज (Simple Interest) - भाग 2:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4562801/175916072225758864496/175916072225758864496_8864496.m3u8
+(Maths & Reasoning) Lecture 25 :- चक्रवृद्धि ब्याज (Compound Interest):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4563860/175924873012618864496/175924873012618864496_8864496.m3u8
+(Maths & Reasoning) Lecture 26 :- चक्रवृद्धि ब्याज (Compound Interest) - भाग 2:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4566537/175950815581158864496/175950815581158864496_8864496.m3u8
+(Maths & Reasoning) Lecture 27 :- समय और कार्य (Time and Work):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4569597/175976621184793100079/175976621184793100079_3100079.m3u8
+(Maths & Reasoning) Lecture  28 :- समय और कार्य (Time and Work) - भाग 2:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4571019/175989357672993100079/175989357672993100079_3100079.m3u8
+(Maths & Reasoning) Lecture 29 :- Time and work Lecture - 2:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4573903/176006566757623100079/176006566757623100079_3100079.m3u8
+(Maths & Reasoning) Lecture 30 :- work and wages:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4576124/176032934539723100079/176032934539723100079_3100079.m3u8
+(Maths & Reasoning) Lecture 31 :- Work and wages - Part 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4577103/176041150054736597551/176041150054736597551_6597551.m3u8
+(Maths & Reasoning) Lecture 32 :- Average:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4578352/176049739966143100079/176049739966143100079_3100079.m3u8
+(Maths & Reasoning) Lecture 33 :- Average Part 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4579369/176058411160383100079/176058411160383100079_3100079.m3u8
+(Maths & Reasoning) Lecture 34 :- Speed Time  & Distance - 01:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4660207/176856583916553100079/176856583916553100079_3100079.m3u8
+(Maths & Reasoning) Lecture 35 :- Speed Time & Distance - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4661046/176865204258453100079/176865204258453100079_3100079.m3u8
+(Maths & Reasoning) Lecture 36 :- Speed time distance (Relative Speed ):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4663650/176891499484933100079/176891499484933100079_3100079.m3u8
+(Maths & Reasoning) Lecture 37 :- Speed Time Distance(Boat and Stream):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4664733/176899872729713100079/176899872729713100079_3100079.m3u8
+(Maths & Reasoning) Lecture 38 :- Partnership & Age:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4666022/176908503234623100079/176908503234623100079_3100079.m3u8
+(Maths & Reasoning) Lecture 39 :- Algebra:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4667154/176917077316803100079/176917077316803100079_3100079.m3u8
+(Maths & Reasoning) Lecture 40 :- Algebra, Part - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4667788/176925708830143100079/176925708830143100079_3100079.m3u8
+(Maths & Reasoning) Lecture 41 :- Algebra, Part - 03:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4669210/176951619732263100079/176951619732263100079_3100079.m3u8
+(Maths & Reasoning) Lecture 42 :-  Triangle (mensuration):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4670166/176960481598783100079/176960481598783100079_3100079.m3u8
+(Maths & Reasoning) Lecture 43 :- Triangle, Part - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4672005/176977523336953100079/176977523336953100079_3100079.m3u8
+(Maths & Reasoning) Lecture 44 :- Quadrilateral (Mensuration):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4673657/177003493519823100079/177003493519823100079_3100079.m3u8
+(Maths & Reasoning) Lecture 45 :- Circle  (Mensuration):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4675025/177012159993923100079/177012159993923100079_3100079.m3u8
+(Maths & Reasoning) Lecture 46 :- Mensuration 3D:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4676679/177020905775553100079/177020905775553100079_3100079.m3u8
+(Maths & Reasoning) Lecture 47 :- Mensuration 3D, Part - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4678408/177029489048933100079/177029489048933100079_3100079.m3u8
+(Maths & Reasoning) Lecture 48 :- Trigonometry:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4679540/177038113595073100079/177038113595073100079_3100079.m3u8
+(Maths & Reasoning) Lecture 49 :- Trigonometry, Part - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4680767/177053588346113100079/177053588346113100079_3100079.m3u8
+(Maths & Reasoning) Lecture 50 :- Statistics (Mean Median Mode):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4681630/177063881153725666980/177063881153725666980_5666980.m3u8
+(Maths & Reasoning) Lecture 51 :- Statistics, Part - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4682739/177072517518903100079/177072517518903100079_3100079.m3u8
+(Maths & Reasoning) Lecture 52 :- Data interpretation:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4683765/177081200352893100079/177081200352893100079_3100079.m3u8
+(Maths & Reasoning) Lecture 53 :- Data interpretation, Part -02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4685075/177089800165133100079/177089800165133100079_3100079.m3u8
+(Maths & Reasoning) Lecture 54 :- Permutations  & Combinations:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4686209/177098529931293100079/177098529931293100079_3100079.m3u8
+(Maths & Reasoning) Lecture 55 :- Combination & Probability:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4687209/177108309513083100079/177108309513083100079_3100079.m3u8
+(Chemistry) Lecture 01 :- Introduction:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/747756574022642400.pdf
+(Chemistry) Lecture 02 :- पदार्थ और उसके गुण (Matter and it's properties):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/554728351930935940.pdf
+(Chemistry) Lecture 03 :- परमाणु संरचना (Atomic Structure):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/559327411877910850.pdf
+(Chemistry) Lecture 04 :- परमाणु संरचना (Atomic Structure), Part - 02:https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/663373062644430000.pdf
+(Chemistry) Lecture 05 :- आवर्त सारणी (Periodic Table):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/867133821128202400.pdf
+(Chemistry) Lecture 06 :- रासायनिक बंधन (Chemical Bonding):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/687196151495779100.pdf
+(Chemistry) Lecture 07 :- रासायनिक अभिक्रिया (Chemical Reaction):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/310669500779585860.pdf
+(Chemistry) Lecture 08 :- धातु और इसके महत्वपूर्ण यौगिक (Metal and it's important Compound):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/465911375945548300.pdf
+(Chemistry) Lecture 09 :- गैसों के नियम (Laws of Gases):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/760453694893035500.pdf
+(Chemistry) Lecture 10 :- कार्बन और उसके यौगिक (carbon and it's compound):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/426509008687599400.pdf
+(Chemistry) Lecture 11 :- अम्ल क्षार और नमक (Acid base and Salt):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/635123792854330800.pdf
+(Chemistry) Lecture 01 :- Introduction:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4664985/176900664531728056764/176900664531728056764_8056764.m3u8
+(Chemistry) Lecture 02 :- पदार्थ और उसके गुण (Matter and it's properties):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4666164/176909300562048056764/176909300562048056764_8056764.m3u8
+(Chemistry) Lecture 03 :- परमाणु संरचना  (Atomic Structure):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4667921/176926562531548056764/176926562531548056764_8056764.m3u8
+(Chemistry) Lecture 04 :- परमाणु संरचना  (Atomic Structure), Part - 02:https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4669356/176952680838878056764/176952680838878056764_8056764.m3u8
+(Chemistry) Lecture 05 :- आवर्त सारणी (Periodic Table):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4670281/176961161822038056764/176961161822038056764_8056764.m3u8
+(Chemistry) Lecture 06 :- रासायनिक बंधन (Chemical Bonding):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4671233/176969737081248056764/176969737081248056764_8056764.m3u8
+(Chemistry) Lecture 07 :- रासायनिक अभिक्रिया (Chemical Reaction):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4672168/176978614519578056764/176978614519578056764_8056764.m3u8
+(Chemistry) Lecture 08 :- धातु और इसके महत्वपूर्ण यौगिक (Metal and it's important Compound):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4672720/176987005046968056764/176987005046968056764_8056764.m3u8
+(Chemistry) Lecture 09 :- गैसों के नियम (Laws of Gases):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4672873/176994158428358056764/176994158428358056764_8056764.m3u8
+(Chemistry) Lecture 10 :- कार्बन और उसके यौगिक (carbon and it's compound):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4677002/177021678638618056764/177021678638618056764_8056764.m3u8
+(Chemistry) Lecture 11 :- अम्ल क्षार और नमक (Acid base and Salt):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4678736/177030926363948056764/177030926363948056764_8056764.m3u8
+(Chemistry) Lecture 12 :- दैनिक जीवन में रसायन (Chemistry in Everyday Life):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4679857/177039570644848056764/177039570644848056764_8056764.m3u8
+(Chemistry) Lecture 13 :- धातु निष्कर्षण (Metallurgy):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4680637/177048144044188056764/177048144044188056764_8056764.m3u8
+(Chemistry) Lecture 14 :- विविध (Miscellaneous):https://d25bmsb5akhb4m.cloudfront.net/file_library/videos/channel_vod_non_drm_hls/4684019/177082809017528056764/177082809017528056764_8056764.m3u8
+(Chemistry) Lecture 12 :- दैनिक जीवन में रसायन (Chemistry in Everyday Life):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/10023569623881678.pdf
+(Chemistry) Lecture 13 :- धातु निष्कर्षण (Metallurgy):https://d1i3vm6evcjhiu.cloudfront.net/166admin_v1/file_manager/pdf/416116613252271200.pdf
+batch thumbnail:https://d1i3vm6evcjhiu.cloudfront.net/166/admin_v1/bundle_management/course/521387337575_WhatsApp%20Image%202026-05-22%20at%2012.43.28%20PM.jpeg
